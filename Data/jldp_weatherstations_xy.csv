@@ -1,0 +1,17 @@
+﻿FID,Layer,Label,GlobalID_2,Status,Type,Date Installed,URL,Notes,x,y
+1,Weather Station,Tinta,4fb8c326-24df-495d-b301-3885f61f33fc,Active,Research Grade,6/1/2021 12:00:00 AM,https://dendra.science/orgs/tnc/stations/60c81c14620d65f93311bfcb,,-120.485011715537,34.571345336238
+2,Weather Station,Sutter,02b64719-309a-4628-a077-ef38ce0592be,Active,Research Grade,5/23/2021 12:00:00 AM,https://dendra.science/orgs/tnc/stations/60c76d4386a2dc4a7f075578,,-120.427294944582,34.5403785884583
+3,Weather Station,Oaks,6fe60045-c892-4173-a3ce-38ff9949cb86,Active,Research Grade,5/14/2021 12:00:00 AM,https://dendra.science/orgs/tnc/stations/60b6ddc886a2dc511407554c,,-120.473295059702,34.5052785180368
+4,Weather Station,M3,2d2f161b-8316-4d1d-9a12-55b2ed5ad1fd,Active,ClimaVUE50,,,,-120.451346711386,34.4476915474983
+5,Weather Station,Cistern,c974beff-ca67-4043-aae3-b95b068b514d,Active,ClimaVUE50,8/9/2022 12:00:00 AM,https://dendra.science/orgs/tnc/status/dangermond-cistern,,-120.415364067199,34.4933830264863
+6,Weather Station,Cojo HQ,48d63f19-7984-4e81-9f5e-78bd30234e7b,Active,ClimaVUE50,5/27/2022 12:00:00 AM,https://dendra.science/orgs/tnc/status/dangermond-cojo-hq,,-120.444795672479,34.4587850921865
+7,Weather Station,North Beach,eb82f5d2-596a-4dd4-8184-368cc8af5959,Active,ClimaVUE50,,,,-120.469197867766,34.467023449381
+8,Weather Station,Little Cojo,9f561b91-0009-4b52-b224-c4924e50280e,Active,ClimaVUE50,,,,-120.420311930059,34.4514009925963
+9,Weather Station,Bunker Hill,6ce83793-140d-40f5-9617-8a525bacc9dc,Active,ClimaVUE50,8/10/2022 12:00:00 AM,https://dendra.science/orgs/tnc/status/dangermond-bunker-hill,,-120.463063115083,34.4907912213938
+10,Weather Station,Repeater,5e4ce1f5-599b-49cd-9852-2285d56b59af,Active,ClimaVUE50,,https://dendra.science/orgs/tnc/status/dangermond-repeator,,-120.454338426742,34.499550527918
+12,Weather Station,Jalama HQ,12eb83dc-fde7-4a6b-bf2d-615de3511534,Active,ClimaVUE50,1/9/2022 12:00:00 AM,https://dendra.science/orgs/tnc/status/jalama-hq,,-120.458686823658,34.5168122173732
+13,Weather Station,Ramajal Field,9325cfe1-1689-4314-986f-db1b870d473c,Active,ClimaVUE50,8/9/2022 12:00:00 AM,https://dendra.science/orgs/tnc/status/dangermond-ramajal,,-120.416060624258,34.5268486928123
+14,Weather Station,Jalachichi,76574fa4-2ece-48ad-ac6e-9677ee664102,Active,ClimaVUE50,10/27/2022 12:00:00 AM,https://dendra.science/orgs/tnc/status/dangermond-jalachichi,,-120.38902040548,34.5164466717329
+17,Weather Station,Army Camp,39e7f52e-0a54-44ae-999d-8baf10c92330,Active,ClimaVUE50,2/1/2022 12:00:00 AM,https://dendra.science/orgs/tnc/status/dangermond-army-camp,,-120.460616410662,34.5011914765361
+19,Weather Station,Quarry,30513320-e4e4-442d-9973-76f0177988d6,Active,,,,,-120.486332612269,34.5323195401212
+20,Cojo Gate,Cojo Gate,7cf3dc83-7a93-46a1-b63b-b49b4a7ae143,Active,,,,,-120.494701105112,34.5087704901604
